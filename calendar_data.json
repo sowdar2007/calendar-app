@@ -1,0 +1,15 @@
+{
+  "tasks": [
+    {
+      "id": "016e26a2-3b46-453d-9187-8424cea57de3",
+      "title": "learning claude code",
+      "description": "coding",
+      "date": "2025-09-11",
+      "time": "11:30",
+      "reminder_minutes": 15,
+      "category": "learning",
+      "completed": false,
+      "created_at": "2025-08-19T10:38:44.036509"
+    }
+  ]
+}
